@@ -13,6 +13,7 @@ const { title = "L'Atelier Zen - Institut de Beauté à Bidart", description = "
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<title>{title}</title>
 		<meta name="description" content={description} />
+		<meta name="robots" content="noindex, nofollow" />
 		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -23,6 +24,9 @@ const { title = "L'Atelier Zen - Institut de Beauté à Bidart", description = "
 	</head>
 
 	<body class="text-gray-900 bg-white font-body">
+		<div role="note" class="bg-amber-100 text-amber-900 text-center text-xs md:text-sm px-4 py-2 border-b border-amber-200">
+			Site de démonstration – L'Atelier Zen est un institut fictif, conçu par Paul de Mascarel.
+		</div>
 		<SiteHeader>
 		</SiteHeader>
 		<main>
